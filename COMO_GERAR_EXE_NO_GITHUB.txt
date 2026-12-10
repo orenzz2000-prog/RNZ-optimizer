@@ -1,0 +1,21 @@
+RNZ OPTIMIZER — COMPILACAO AUTOMATICA PELO GITHUB
+
+IMPORTANTE
+Este pacote contem o codigo-fonte e um workflow de compilacao. O EXE ainda NAO foi compilado nem testado. A compilacao ocorre nos servidores Windows do GitHub Actions; voce nao precisa instalar .NET ou Visual Studio no seu PC.
+
+PASSO A PASSO
+1. Extraia este ZIP no computador.
+2. Entre em https://github.com e crie um repositorio novo.
+3. Para facilitar a disponibilizacao do codigo correspondente exigido pela GPL-3.0, prefira um repositorio Public. Mantenha o arquivo LICENSE e os creditos originais.
+4. Abra o repositorio vazio, escolha Add file > Upload files.
+5. Envie TODO o conteudo de dentro da pasta RNZ-OPTIMIZER extraida, incluindo a pasta oculta .github. Nao envie apenas o ZIP e nao crie uma pasta extra envolvendo tudo. Os arquivos Optimizer.sln, LICENSE e a pasta .github devem ficar na raiz do repositorio.
+6. Clique em Commit changes.
+7. Abra a aba Actions do repositorio. O workflow Build RNZ OPTIMIZER deve iniciar automaticamente. Se nao iniciar, abra o workflow e clique em Run workflow.
+8. Espere terminar. Se ficar verde, abra a execucao, desca ate Artifacts e baixe RNZ-OPTIMIZER-Windows.
+9. Extraia o arquivo baixado. O executavel e os arquivos de suporte estarao dentro da pasta.
+
+SE DER ERRO
+Abra Actions > a execucao que ficou vermelha > Build versao Release e copie as linhas finais do erro para enviar ao assistente. Nao tente executar comandos de otimizacao do Windows sem entender o que eles alteram.
+
+LICENCA
+O projeto e uma modificacao de codigo sob GNU GPL v3. Preserve LICENSE e os avisos de copyright. Se distribuir o executavel, disponibilize tambem o codigo-fonte correspondente sob GPL-3.0.

@@ -1,0 +1,20 @@
+RNZ OPTIMIZER — personalização de interface
+
+Código-base original: hellzerg (deadmoon).
+Personalização visual e de identidade: Renzo.
+
+Este projeto é uma modificação de código distribuído sob GNU General Public License v3 (GPL-3.0).
+O código original e os avisos de copyright/licença foram preservados. Esta versão modificada
+deve continuar sendo distribuída sob GPL-3.0, com o código-fonte correspondente disponível.
+
+Alterações desta edição:
+- Nome do produto e identidade visual RNZ OPTIMIZER.
+- Paleta escura em preto/grafite com vermelho.
+- Créditos de personalização para Renzo.
+- Links externos e atualização automática do projeto original desativados.
+
+Ainda não foram adicionados perfis automáticos AMD/NVIDIA. Eles exigem detecção confiável
+do adaptador gráfico e revisão individual das opções antes de aplicar alterações.
+
+Não há garantia de aumento de FPS. Faça backup e crie ponto de restauração antes de
+utilizar ajustes de sistema.
